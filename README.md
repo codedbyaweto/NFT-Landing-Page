@@ -1,19 +1,30 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# 🖼️ Insanely Expensive JPEGs
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A fun mock NFT landing page built as part of the **Scrimba Frontend Developer Career Path**.  
+This project playfully showcases the hype around NFTs by presenting fictional digital art and collectibles with absurd price tags.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+---
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## 🧠 About the Project
 
-Happy Coding!
+This page is a simple **HTML & CSS project** designed to strengthen layout and styling skills.  
+It uses responsive design, typography from Google Fonts, and modern CSS practices to simulate a real product landing page.
+
+---
+
+## 🧩 Features
+
+- Semantic HTML structure  
+- Styled layout using modern CSS  
+- Google Fonts integration (`Roboto`)  
+- Call-to-action buttons with hover states  
+- Fun, tongue-in-cheek content mocking NFT culture
+
+---
+
+## 🧱 Tech Stack
+
+- **HTML5**  
+- **CSS3**
+
+---
